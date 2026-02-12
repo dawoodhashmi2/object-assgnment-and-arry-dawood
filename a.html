@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+
+        document.write("question 1" + "<br><br>")
+        let arry = ["pakistan", "india", "maleshia", "chaina", "russia"]
+        document.write(arry)
+        document.write("<br>" + "<br>")
+
+
+        document.write("question 2" + "<br><br>")
+        let ar = [12, 13, 45, 67]
+        document.write(ar[0], ar[3])
+        document.write("<br>" + "<br>")
+
+
+        document.write("question 3" + "<br><br>")
+        let arr = ["apple", "mango", "grapes"]
+        document.write("new list")
+        arr.unshift("melon")
+        document.write(arr)
+        document.write("<br>" + "<br>")
+
+
+        document.write("question 4" + "<br><br>")
+        let x = ["dawood", "haroon,", "mooosa"]
+        x.pop()
+        document.write(x)
+        document.write("<br>" + "<br>")
+
+
+        document.write("question 5" + "<br><br>")
+        let city = ["sukkur", "karacji", "hyderabad"]
+        city.unshift("islamabad")
+        document.write(city);
+        document.write("<br>" + "<br>")
+
+
+        document.write("question 6" + "<br><br>")
+        let greater = [12, 56, 34, 80, 1]
+        let dispaly = greater.filter(function (n) {
+            return n > 50
+        });
+        document.write(dispaly);
+        document.write("<br>" + "<br>")
+
+
+        document.write("question 7" + "<br><br>")
+        let ten = [122, 456, 5]
+        let result = ten.map(function (dawood) {
+            return dawood + 10
+        })
+        document.write(result);
+        document.write("<br>" + "<br>")
+
+
+        document.write("question 8" + "<br><br>")
+        let first = ["Dawood", "haroon"]
+        let last = ["moosa", "essa"]
+        let all = first.concat(last)
+        document.write(all);
+        document.write("<br>" + "<br>")
+
+
+        document.write("question 8" + "<br><br>")
+        let product = ["mobile", "laptop", "charger", "tablet", "computer"]
+        let find = product.includes("tablet")
+        document.write(find);
+        document.write("<br>" + "<br>")
+
+
+        document.write("question 9" + "<br><br>")
+        let students = ["dawood", "haroon", "mooosa"]
+        document.write(students)
+        document.write("<br>" + "<br>")
+
+        document.write("question 10" + "<br><br>")
+        let f = students[0]
+        let l = students[1]
+        document.write(f, l);
+        document.write("<br>" + "<br>")
+
+
+        document.write("question 11" + "<br><br>")
+        let obj = {
+            name: "dawood",
+            age: 16,
+            cource: "web"
+        }
+        document.write(obj.name)
+        document.write("<br>" + "<br>")
+
+
+        document.write("question 12" + "<br><br>")
+        document.write(obj["age"]);
+        document.write("<br>" + "<br>")
+
+
+        document.write("question 13" + "<br><br>")
+        let book = {
+            title: "english",
+            author: "dawood",
+            price: 200
+        }
+        document.write(book.price = 300);
+        document.write("<br>" + "<br>");
+
+
+        document.write("question 14" + "<br><br>")
+        let employ = {
+            name: "dawood",
+            salary: 8000,
+        }
+        employ.department = "sukkur"
+        document.write(JSON.stringify(employ));
+        document.write("<br>" + "<br>");
+
+
+        document.write("question 15" + "<br><br>")
+        delete employ.salary;
+        document.write(JSON.stringify(employ))
+        document.write("<br>" + "<br>");
+
+
+        document.write("question 16" + "<br><br>")
+        let car = {
+            brand: " BMW ",
+            name: " M5 compition ",
+            model: " 2019 "
+        }
+        document.write(car.brand)
+        document.write(car.name)
+        document.write(car.model);
+        document.write("<br>" + "<br>");
+
+
+        document.write("question 17" + "<br><br>")
+        let person = {
+            "full name": "Ali Khan",
+            age: 25
+        };
+        document.write("Full Name: " + person["full name"] + "<br>");
+        document.write("Age: " + person.age);
+        document.write("<br>" + "<br>");
+
+
+        document.write("question 18" + "<br><br>")
+        let studentss = [
+            { name: "Ali", age: 20 },
+            { name: "Sara", age: 22 }
+        ];
+        document.write(studentss[0].name + "<br>")
+        document.write(studentss[1].age);
+        document.write("<br>" + "<br>");
+
+
+        document.write("question 19" + "<br><br>")
+        let student = [
+            { name: "Ali", age: 20 },
+            { name: "Sara", age: 22 }
+        ];
+        student.push({ name: "dawood", age: 16 });
+        document.write(JSON.stringify(student))
+        document.write("<br>" + "<br>");
+
+
+        document.write("question 20" + "<br><br>")
+        let stu1 = { name: "dawood", age: 16 }
+        let stu2 = { name: "haroon", age: 15 }
+        let stu3 = { name: "essa", age: 11 };
+        let allstu = [stu1, stu2, stu3];
+        for (let i = 0; i < allstu.length; i++) {
+            document.write(JSON.stringify(allstu[i]));
+        }
+
+
+
+
+
+
+
+    </script>
+</body>
+
+</html>
